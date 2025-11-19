@@ -1,0 +1,107 @@
+{
+    "users":[
+        {
+            "id":1,
+            "name":"Maria",
+            "surname":"Talpa",
+            "photo_url":"https://www.shutterstock.com/image-photo/anonymous-person-shaded-portrait-woman-600nw-2499086545.jpg",
+            "balance":2000
+        },
+        {
+              "id":2,
+            "name":"Platon",
+            "surname":"Talpa",
+            "photo_url":"https://st.depositphotos.com/1898481/3932/i/450/depositphotos_39322185-stock-photo-male-silhouette-isolated-on-white.jpg",
+            "balance":3800
+        },
+        {
+              "id":3,
+            "name":"Anastasia",
+            "surname":"Talpa",
+            "photo_url":"https://t4.ftcdn.net/jpg/04/93/81/43/360_F_493814352_XTdcW3xEzJPtzqx54IMHVanSQibtxUlQ.jpg",
+            "balance":4500
+        }
+    ],
+    "products":[
+        {
+            "id":1,
+            "name":"black-cat",
+            "description":"black cat",
+            "price":5000,
+            "author_id":1,
+            "photo_url":"https://external-preview.redd.it/DIRfUadcVi9RZRR196e2Gm7sRTi60qNjmNi0oaCf5fw.jpg?auto=webp&s=c513d6ea178aed523f4c5e98567f96f278f814f2"
+        },
+        {
+             "id":2,
+            "name":"white-cat",
+            "description":"white cat",
+            "price":5100,
+            "author_id":2,
+            "photo_url":"https://www.thesprucepets.com/thmb/dO4KOe9_4qokOgiObitGGMJQIec=/1999x0/filters:no_upscale():strip_icc()/twenty20_e47b3798-dd9b-40b1-91ef-1d820337966e-5aa3f798642dca00363b0df1.jpg"
+        },
+        {
+             "id":3,
+            "name":"gray-cat",
+            "description":"gray cat",
+            "price":2000,
+            "author_id":3,
+            "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLSlC-E-JZcVUVVJ4C8p8bONJHCD_-ugaPg&s"
+        },
+        {
+             "id":4,
+            "name":"orange-cat",
+            "description":"orange cat",
+            "price":4900,
+            "author_id":2,
+            "photo_url":"https://www.orangepet.in/cdn/shop/articles/selective-closeup-cute-kitten-floor_1_600x600_crop_center.jpg?v=1693461218"
+        },
+        {
+             "id":5,
+            "name":"brown-cat",
+            "description":"brown cat",
+            "price":6000,
+            "author_id":1,
+            "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1Vx4C4LQpkzylhkZD8v1MWShwUBmLfD7IA&s"
+        },
+        {
+             "id":6,
+            "name":"white-black-cat",
+            "description":"white black cat",
+            "price":10000,
+            "author_id":2,
+            "photo_url":"https://www.catster.com/wp-content/uploads/2023/11/Tuxedo-indoor-cat-sitting-on-the-bed_Maria-Wan_Shutterstock.jpg"
+        },
+        {
+             "id":7,
+            "name":"white-orange-cat",
+            "description":"white orange cat",
+            "price":8000,
+            "author_id":3,
+            "photo_url":"https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE5fHx8ZW58MHx8fHx8"
+        },
+        {
+             "id":8,
+            "name":"black-orange-cat",
+            "description":"black orange cat",
+            "price":30000,
+            "author_id":1,
+            "photo_url":"https://www.shutterstock.com/image-photo/young-tricolored-domestic-pet-cat-600nw-2227487431.jpg"
+        },
+        {
+             "id":9,
+            "name":"black-orange-white-cat",
+            "description":"black orange white cat",
+            "price":30000,
+            "author_id":2,
+            "photo_url":"https://smart.dhgate.com/wp-content/uploads/2025/08/calico-cat.jpg"
+        },
+        {
+             "id":10,
+            "name":"black-orange-white-brown-cat",
+            "description":"black orange white brown cat",
+            "price":200000000000,
+            "author_id":3,
+            "photo_url":"https://cdn.britannica.com/93/181393-050-9FC2E61A/cat-Alison-Eldridge-orange-Calico.jpg"
+        }
+    ]
+}
